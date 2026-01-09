@@ -1,0 +1,26 @@
+::: {.hidden}
+$$
+ \def\RR{{\bf R}}
+ \def\bold#1{{\bf #1}}
+$$
+:::
+# Test 
+
+
+::: {#thm-line}
+## Line
+There exist a non-Archimedean valuation $v: \mathbb{R} \rightarrow \{0\} \cup G$ with values in an ordered abelian group $G$ such that $v\left(\frac{1}{2}\right) > 1$.
+:::
+
+::: {.proof}
+By induction.
+:::
+
+### Test333
+See @thm-line.
+
+::: { .callout-warning}
+## Cross-Referencing a Tip
+
+Yes! or No Maybe!
+:::

@@ -2,6 +2,7 @@ project:
   type: website
   preview:
     port: 9000
+    browser: false
 
 website:
   title: "Knots and 3-Manifolds"
@@ -9,6 +10,9 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - test.qmd
+  site-url: https://aru.quest
+  site-path: /knots-and-manifolds/
 
 format:
   html:
