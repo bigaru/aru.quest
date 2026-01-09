@@ -1,0 +1,57 @@
+**/*.quarto_ipynb
+
+# ----------------------------
+# Quarto (rendered output)
+# ----------------------------
+/_site/
+/_book/
+/docs/
+
+# Quarto caches
+/.quarto/
+/.quarto_cache/
+**/.quarto/
+**/.quarto_cache/
+
+# ----------------------------
+# R / renv (if you use R)
+# ----------------------------
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+
+# renv (pick your preference: usually keep renv.lock, ignore library)
+/renv/library/
+/renv/local/
+/renv/python/
+/renv/staging/
+# Keep renv.lock tracked (don't ignore it)
+
+# ----------------------------
+# Jupyter / Python (if you use Jupyter)
+# ----------------------------
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Quarto sometimes creates embedded notebook artifacts
+**/*.nb.html
+
+# ----------------------------
+# OS / editor noise
+# ----------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ----------------------------
+# Logs / temp
+# ----------------------------
+*.log
+*.tmp
