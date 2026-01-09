@@ -12,7 +12,7 @@ website:
         text: Home
       - test.qmd
   site-url: https://aru.quest
-  site-path: /knots-and-manifolds/
+#  site-path: /knots-and-manifolds/
 
 format:
   html:
